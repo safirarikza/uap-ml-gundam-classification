@@ -1,0 +1,21 @@
+{
+  "classes": [
+    "gundam_federation",
+    "parts_other",
+    "zeon_zaku_mecha"
+  ],
+  "MobileNetV2": {
+    "model": "MobileNetV2",
+    "test_accuracy": 0.7865,
+    "f1_macro": 0.7746,
+    "f1_weighted": 0.8046,
+    "infer_ms_per_img": 81.23
+  },
+  "ResNet50": {
+    "model": "ResNet50",
+    "test_accuracy": 0.8371,
+    "f1_macro": 0.7953,
+    "f1_weighted": 0.8384,
+    "infer_ms_per_img": 115.1
+  }
+}
