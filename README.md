@@ -30,7 +30,7 @@ Aplikasi klasifikasi citra model kit Gundam berbasis Convolutional Neural Networ
   - **Confusion Matrix ResNet50:**
     ![Confusion Matrix ResNet50](assets/metrics/cm_resnet50.png)
   - **Grafik Perbandingan Model:**
-    ![Grafik Perbandingan Model](assets/metrics/model_comparison.png)
+    ![Grafik Perbandingan Model](assets/metrics/model_comparison_curves.png)
   - Ringkasan Metrik JSON: `app/models/metrics_summary.json`
 
 ## Dataset Sources & Image Count Summary
