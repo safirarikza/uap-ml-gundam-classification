@@ -57,7 +57,7 @@ Karena belum tersedia dataset gambar klasifikasi Gundam tunggal yang memenuhi sy
 ## Installation Steps
 1. Clone repositori ini dan masuk ke folder proyek:
    ```bash
-   git clone [https://github.com/safirarikza/uap-ml-gundam-classification.git](https://github.com/safirarikza/uap-ml-gundam-classification.git)
+  git clone https://github.com/safirarikza/uap-ml-gundam-classification.git
    cd uap-ml-gundam-classification
    ```
 2. Pasang dependensi:
