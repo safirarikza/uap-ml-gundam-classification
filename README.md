@@ -59,3 +59,12 @@ Karena belum tersedia dataset gambar klasifikasi Gundam tunggal yang memenuhi sy
    ```bash
    git clone [https://github.com/safirarikza/uap-ml-gundam-classification.git](https://github.com/safirarikza/uap-ml-gundam-classification.git)
    cd uap-ml-gundam-classification
+   ```
+2. Pasang dependensi:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Jalankan aplikasi Streamlit secara lokal:
+   ```bash
+   streamlit run app/app.py
+   ```
