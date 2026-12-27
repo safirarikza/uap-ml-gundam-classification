@@ -5,8 +5,8 @@
 **Program Studi:** Informatika — Universitas Muhammadiyah Malang  
 
 ## Live Demo Link
-- **Streamlit Community Cloud:** https://uap-ml-gundam-classification-safirarikza.streamlit.app
-- **GitHub Releases (Model Weights `v1.0.0`):** https://github.com/safirarikza/uap-ml-gundam-classification/releases/tag/v1.0.0
+- **Streamlit Community Cloud:** [Buka Aplikasi Streamlit](https://uap-ml-gundam-classification-safirarikza.streamlit.app)
+- **GitHub Releases (Model Weights `v1.0.0`):** [Unduh Bobot v1.0.0](https://github.com/safirarikza/uap-ml-gundam-classification/releases/tag/v1.0.0)
 
 ## Project Description
 Aplikasi klasifikasi citra model kit Gundam berbasis Convolutional Neural Network (CNN) menggunakan **MobileNetV2** dan **ResNet50** dengan antarmuka web Streamlit serta visualisasi **Grad-CAM** untuk membandingkan akurasi, F1-macro, dan kecepatan inferensi antar-arsitektur. Dataset hasil augmentasi terdiri dari **4.190 gambar** pada 3 kelas: `gundam_federation`, `parts_other`, dan `zeon_zaku_mecha`.
@@ -25,9 +25,12 @@ Aplikasi klasifikasi citra model kit Gundam berbasis Convolutional Neural Networ
 
 - **Perbandingan Singkat:** **ResNet50** unggul pada akurasi uji (0.8371 vs. 0.7865) dan F1-macro (0.7953 vs. 0.7746), sedangkan **MobileNetV2** lebih cepat dalam inferensi (81.23 ms/img vs. 115.1 ms/img).
 - **Aset Visualisasi Metrik (`assets/metrics/`):**
-  - Confusion Matrix MobileNetV2: `assets/metrics/cm_mobilenetv2.png`
-  - Confusion Matrix ResNet50: `assets/metrics/cm_resnet50.png`
-  - Grafik Perbandingan Model: `assets/metrics/model_comparison.png`
+  - **Confusion Matrix MobileNetV2:**
+    ![Confusion Matrix MobileNetV2](assets/metrics/cm_mobilenetv2.png)
+  - **Confusion Matrix ResNet50:**
+    ![Confusion Matrix ResNet50](assets/metrics/cm_resnet50.png)
+  - **Grafik Perbandingan Model:**
+    ![Grafik Perbandingan Model](assets/metrics/model_comparison.png)
   - Ringkasan Metrik JSON: `app/models/metrics_summary.json`
 
 ## Dataset Sources & Image Count Summary
