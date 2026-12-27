@@ -56,15 +56,15 @@ Karena belum tersedia dataset gambar klasifikasi Gundam tunggal yang memenuhi sy
 
 ## Installation Steps
 1. Clone repositori ini dan masuk ke folder proyek:
-   ```bash
-  git clone https://github.com/safirarikza/uap-ml-gundam-classification.git
-   cd uap-ml-gundam-classification
-   ```
+```bash
+git clone https://github.com/safirarikza/uap-ml-gundam-classification.git
+cd uap-ml-gundam-classification
+```
 2. Pasang dependensi:
-   ```bash
-   pip install -r requirements.txt
-   ```
+```bash
+pip install -r requirements.txt
+```
 3. Jalankan aplikasi Streamlit secara lokal:
-   ```bash
-   streamlit run app/app.py
-   ```
+```bash
+streamlit run app/app.py
+```
